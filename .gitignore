@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+
+# Google Service Account Key
+service-account.json
+
+# Bun
+bun.lockb
+# If you prefer keeping the lockfile, you can comment the line above
+# but usually it's good to keep for consistency in team projects.
+# However, .env and keys MUST be ignored.
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.log*
+
+# OS files
+.DS_Store
+Thumbs.db
