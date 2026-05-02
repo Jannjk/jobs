@@ -1,5 +1,4 @@
-# JF - Job Finder for Software Engineers
-
+# Personal tool for finding job listings
 A specialized job search automation tool designed to help me find internship and software engineering roles. It combines the Google Places API with a custom web crawler to identify local tech companies and extract direct job listings, exporting them to Google Sheets for easy tracking.
 
 ## Strategy & Algorithm
